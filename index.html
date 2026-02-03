@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TMP Transport</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <img src="logo.png" alt="TMP Transport Logo" class="logo">
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#booking">Booking</a>
+      <a href="#tracking">Tracking</a>
+      <button id="themeToggle">🌙 Dark Mode</button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h2 id="headline">OUR TRUSTED TRANSPORT</h2>
+    <p id="topic">Book and track vehicles with hour limit</p>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="booking" class="card">
+    <h3>Book Our Transport</h3>
+
+    <form id="bookingForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+
+      <select id="type" required>
+        <option value="">Select Vehicle</option>
+        <option value="jcb">JCB</option>
+        <option value="tractor">TRACTOR</option>
+        <option value="harvester">HARVESTER</option>
+      </select>
+
+      <input type="date" id="date" required />
+
+      <!-- HOURS UI -->
+      <input 
+        type="number" 
+        id="hours" 
+        placeholder="Enter Hours (Max 8)" 
+        min="1" 
+        max="8" 
+        required 
+      />
+
+      <button type="submit">Book Now</button>
+    </form>
+  </section>
+
+  <section id="tracking" class="card">
+  <h3>Track Your Transport</h3>
+
+  <div class="track-box">
+    <input 
+      type="text" 
+      id="trackId" 
+      class="track-input"
+      placeholder="Enter Booking ID" 
+    />
+    <button 
+      class="track-btn"
+      onclick="trackBooking()">
+      Track
+    </button>
+  </div>
+
+  <p id="trackResult"></p>
+</section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>📞 Phone: 9843500901 | © TMP Transport</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
